@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>위험성평가 포털 — 교육·자료실</title>
+  <meta name="description" content="위험성평가 담당자를 위한 교육자료, 체크리스트, 사례집을 모아놓은 미니멀 & 전문 포털."/>
+  <style>
+    :root{
+      --bg:#f7f8fa; --card:#ffffff; --accent:#0f1724; --muted:#6b7280;
+      --maxw:1100px; font-family:Inter, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--accent);-webkit-font-smoothing:antialiased}
+    .wrap{max-width:var(--maxw);margin:40px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:44px;height:44px;border-radius:8px;background:#e6eefc;display:flex;align-items:center;justify-content:center;font-weight:700;color:#063;/* demo */}
+    h1{margin:0;font-size:20px}
+    nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-size:14px}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;margin-top:28px;align-items:start}
+    .card{background:var(--card);border-radius:12px;padding:20px;box-shadow:0 6px 18px rgba(16,24,40,0.04)}
+    .lead{color:var(--muted);line-height:1.6;margin-top:10px}
+    .cta{margin-top:16px;display:flex;gap:10px}
+    .btn{padding:10px 14px;border-radius:8px;border:none;cursor:pointer;font-weight:600}
+    .btn-primary{background:#0b5fff;color:white}
+    .btn-ghost{background:transparent;border:1px solid #e6e9ef;color:var(--accent)}
+    .resources{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+    .res-item{display:flex;flex-direction:column;gap:8px;padding:12px;border-radius:10px;border:1px solid #eef2f6}
+    .res-item small{color:var(--muted)}
+    .tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+    .tool{background:#f3f6fb;padding:8px 10px;border-radius:8px;font-size:13px;color:var(--muted)}
+    footer{margin-top:34px;text-align:center;color:var(--muted);font-size:13px;padding:20px}
+    /* responsive */
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .resources{grid-template-columns:1fr}
+    }
+    /* small UI: checklist preview */
+    .checklist{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+    .checklist li{display:flex;gap:10px;align-items:flex-start}
+    .dot{width:10px;height:10px;border-radius:3px;background:#0b5fff;margin-top:6px;flex:0 0 10px}
+    a.link{color:#0b5fff;text-decoration:none;font-weight:600}
+    .pdf-embed{height:260px;width:100%;border-radius:8px;border:1px solid #eaeef6;overflow:hidden}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">위험</div>
+        <div>
+          <h1>위험성평가 포털</h1>
+          <div style="font-size:13px;color:var(--muted)">담당자를 위한 교육·매뉴얼 · 체크리스트</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#overview">개요</a>
+        <a href="#materials">자료실</a>
+        <a href="#tools">도구</a>
+        <a href="#contact">문의</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="overview">
+      <div class="card">
+        <h2>실무 중심의 위험성평가 자료와 템플릿</h2>
+        <p class="lead">법적 기준과 현장 적용을 모두 고려한 교육자료, 체크리스트, 사례집을 한곳에 모았습니다. 사업장 특성에 맞는 평가방법(3단계 판단법, JSA 등)과 실행 우선순위 설정 가이드를 제공합니다.</p>
+        <div class="cta">
+          <button class="btn btn-primary" onclick="document.getElementById('materials').scrollIntoView({behavior:'smooth'})">자료실 보기</button>
+          <a class="btn btn-ghost" href="#tools">도구 · 체크리스트</a>
+        </div>
+
+        <h3 style="margin-top:18px">핵심 체크리스트(미리보기)</h3>
+        <ul class="checklist" aria-hidden="false">
+          <li><span class="dot"></span><div><strong>평가 계획 수립</strong><div style="color:var(--muted);font-size:13px">범위·팀 구성·일정·기법 선정</div></div></li>
+          <li><span class="dot"></span><div><strong>현장 위험요인 식별</strong><div style="color:var(--muted);font-size:13px">근로자 면담·순회점검·데이터 검토</div></div></li>
+          <li><span class="dot"></span><div><strong>위험도 결정 및 우선순위</strong><div style="color:var(--muted);font-size:13px">허용기준 비교·감소대책 제시</div></div></li>
+        </ul>
+      </div>
+
+      <aside>
+        <div class="card">
+          <h4>교육 일정 (예시)</h4>
+          <div style="font-size:13px;color:var(--muted);margin-top:6px">
+            - 기본 교육: 위험성평가 절차(2시간)<br>
+            - 실무 워크숍: JSA 적용 사례(4시간)<br>
+            - 온라인: 지침 해설서 학습(자율)
+          </div>
+
+          <div style="margin-top:12px">
+            <h4 style="margin-bottom:8px">빠른 도구</h4>
+            <div class="tools">
+              <div class="tool">3단계 판단법 템플릿</div>
+              <div class="tool">JSA 워크시트</div>
+              <div class="tool">위험감소 조치 우선순위표</div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="materials" style="margin-top:22px">
+      <div class="card">
+        <h3>자료실 — 공식 지침 · 매뉴얼</h3>
+        <p class="lead">아래 자료는 담당자가 현장에서 바로 참고할 수 있는 공식 문서와 매뉴얼입니다. (PDF 원문 링크)</p>
+
+        <div class="resources" role="list">
+          <!-- Resource 1 -->
+          <div class="res-item" role="listitem">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <strong>사업장 위험성평가에 관한 지침 (고용노동부)</strong>
+                <div><small>고용노동부 고시 · 최신 개정판 참조</small></div>
+              </div>
+              <div style="text-align:right">
+                <a class="link" href="https://kiha21.or.kr/?kboard_content_redirect=12584" target="_blank" rel="noopener">원문 보기</a>
+              </div>
+            </div>
+            <div style="font-size:13px;color:var(--muted);margin-top:8px">법적근거와 적용범위, 사업장별 실행요령 포함.</div>
+          </div>
+
+          <!-- Resource 2 -->
+          <div class="res-item" role="listitem">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <strong>위험성평가 지침 해설서 (고용노동부·안전보건공단)</strong>
+                <div><small>지침별 실무 적용 사례·해설</small></div>
+              </div>
+              <div><a class="link" href="https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000191&dataSid=395753" target="_blank" rel="noopener">원문 보기</a></div>
+            </div>
+            <div style="font-size:13px;color:var(--muted);margin-top:8px">현장 적용 예제와 체크리스트가 상세히 수록되어 있습니다.</div>
+          </div>
+
+          <!-- Resource 3 -->
+          <div class="res-item" role="listitem">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <strong>KRAS — 위험성평가 시스템 안내 (KOSHA)</strong>
+                <div><small>위험성평가 전산 시스템 및 자료실</small></div>
+              </div>
+              <div><a class="link" href="https://kras.kosha.or.kr/" target="_blank" rel="noopener">KRAS 접속</a></div>
+            </div>
+            <div style="font-size:13px;color:var(--muted);margin-top:8px">평가 양식 제출·사례 데이터베이스 이용 가능.</div>
+          </div>
+
+          <!-- Resource 4 -->
+          <div class="res-item" role="listitem">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <strong>화학물질 위험성평가 매뉴얼 (안전보건공단)</strong>
+                <div><small>물질별 유해성 평가 템플릿</small></div>
+              </div>
+              <div><a class="link" href="https://www.kosha.or.kr/kosha/data/musculoskeletalPreventionData_A.do?article.no=296371" target="_blank" rel="noopener">원문 보기</a></div>
+            </div>
+            <div style="font-size:13px;color:var(--muted);margin-top:8px">화학물질 특성·관리대책 예시 포함.</div>
+          </div>
+        </div>
+
+        <div style="margin-top:14px;font-size:13px;color:var(--muted)">
+          필요하시면 위 자료들을 바로 임베드하거나, 조직 맞춤형 체크리스트(PDF/엑셀)로 변환해 드립니다.
+        </div>
+      </div>
+    </section>
+
+    <section id="tools" style="margin-top:20px">
+      <div class="card">
+        <h3>실무 도구 · 템플릿</h3>
+        <p class="lead">다운 가능한 워크시트와 체크리스트 예시(데모):</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+          <div class="res-item">
+            <strong>JSA 워크시트 (샘플)</strong>
+            <div style="font-size:13px;color:var(--muted);margin-top:6px">공정/위험요인/통제조치/책임자 기입란 포함.</div>
+            <div style="margin-top:8px"><a class="link" href="#" onclick="alert('샘플 다운로드 동작(데모)')">샘플 다운로드 (데모)</a></div>
+          </div>
+          <div class="res-item">
+            <strong>3단계 판단법 템플릿</strong>
+            <div style="font-size:13px;color:var(--muted);margin-top:6px">간단한 위험도 산정 표준(저/중/고)</div>
+            <div style="margin-top:8px"><a class="link" href="#" onclick="alert('샘플 다운로드 동작(데모)')">샘플 다운로드 (데모)</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:20px">
+      <div class="card">
+        <h3>문의 / 컨설팅 요청</h3>
+        <p class="lead">현장 맞춤형 위험성평가 템플릿 제작이나 교육 구성안이 필요하면 아래로 연락주세요.</p>
+        <form onsubmit="event.preventDefault(); alert('전송(데모): ' + document.getElementById('org').value)">
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <input id="org" placeholder="조직명 / 부서" style="flex:1;padding:10px;border-radius:8px;border:1px solid #e6e9ef" />
+            <input id="email" placeholder="이메일" style="flex:1;padding:10px;border-radius:8px;border:1px solid #e6e9ef" />
+          </div>
+          <div style="margin-top:10px">
+            <textarea id="msg" rows="3" placeholder="요청사항(간단히)" style="width:100%;padding:10px;border-radius:8px;border:1px solid #e6e9ef"></textarea>
+          </div>
+          <div style="margin-top:10px">
+            <button class="btn btn-primary" type="submit">요청 전송 (데모)</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> 위험성평가 포털 — 제작 샘플 | 참고문서: 고용노동부·안전보건공단·KOSHA
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
